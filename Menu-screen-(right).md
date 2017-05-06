@@ -22,6 +22,10 @@ Shows or hides the exact values of the position where the mouse is pointing.
 * Automatic scale : each channel is independant and uses the best Y scale they can find, so that the max value is the top of the Graph and the min value is the bottom.
 * Same scale : the best Y scale that can be found, so that every channels use the same scale.
 
+### Curves / lines
+
+By default, the Graph smooths lines between data points to make it prettier. However, sometimes one can want to have straight lines between data points ; this is the button to do so. Also, when dealing with a really large array, drawing lines instead of curves can improve performance and reduce lag.
+
 ### Connect to Stepper
 
 This is currently in developpement, and doesn't work perfectly yet.
